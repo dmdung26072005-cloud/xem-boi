@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dmdung26072005-cloud.github.io/xem-boi/sitemap.xml
